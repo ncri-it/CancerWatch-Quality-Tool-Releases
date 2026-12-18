@@ -213,8 +213,13 @@ figcaption { font-size: 14px; color: var(--text-muted); margin-top: 8px; }
 .features-title { font-weight: 700; font-size: 17px; flex: 0 0 auto; }
 .features-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 36px; font-size: 15px; }
 
+/* Rules Engine API: the About layout, closed by a button in the selected-control colours. */
+#api { padding: 72px 24px; }
+.api-link { align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; box-sizing: border-box; padding: 10px 22px; border: 2px solid var(--control-on-border); border-radius: 8px; background: var(--control-on-bg); color: var(--control-on-text); font-size: 16px; font-weight: 500; text-decoration: none; }
+.api-link:hover { background: var(--link-hover); border-color: var(--link-hover); color: var(--control-on-text); }
+
 /* About */
-#about { padding: 72px 24px; }
+#about { padding: 72px 24px; border-top: 1px solid var(--rule); }
 .about-inner { display: flex; flex-wrap: wrap; gap: 24px 64px; }
 .about-inner h2 { flex: 0 1 280px; }
 .about-body { flex: 1 1 560px; min-width: 0; max-width: 760px; display: flex; flex-direction: column; gap: 18px; font-size: 17px; }
@@ -273,7 +278,8 @@ ul.req li { margin: 4px 0; }
 .footer-links { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
 
 /* Responsive */
-@media (max-width: 768px) {
+/* 840px is the narrowest width at which the seven header links still fit on one line. */
+@media (max-width: 840px) {
   .nav-desktop { display: none; }
   .nav-mobile { display: block; margin-left: auto; }
 }

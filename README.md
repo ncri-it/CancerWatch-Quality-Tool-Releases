@@ -95,6 +95,19 @@ check the `alt` text and caption in `site/index.html` still describe it. Every s
 show synthetic data only: no real patient, tumour or registry identifiers. Rendered previews of
 the whole page are not kept in the repository.
 
+### The Rules Engine API page
+
+`site/api/v1.4/index.html` is the reference page for the Rules Engine API, the contract a rules
+engine implements so the tool can run it. It is public at
+https://ncri-it.github.io/CancerWatch-Quality-Tool-Releases/api/v1.4/, one folder per contract
+version, and linked from the download page's "Rules Engine API" section and its footer. That
+section says registries cannot use the API from their own systems yet: change its wording only
+when that becomes true. The file is generated in the application's
+repository from its OpenAPI description, so do not edit it here: replace it with a new build. It
+is a single self-contained file and the deploy copies it as it is. Unlike the download page it
+makes one outside request: the Redocly logo beside "API docs by" in its sidebar is loaded from
+Redocly's server.
+
 ### Other notes
 
 - Fonts: the same two Roboto files the application ships (variable weight 300 to 700, latin and
